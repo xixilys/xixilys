@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="140" viewBox="0 0 420 140" role="img" aria-label="tabswarm">
+<style>
+.bg{fill:#ffffff;stroke:#d0d7de}.t{fill:#1f2328}.s{fill:#57606a}.d{fill:#57606a}
+@media (prefers-color-scheme: dark){.bg{fill:#0d1117;stroke:#30363d}.t{fill:#e6edf3}.s{fill:#8b949e}.d{fill:#9198a1}}
+text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+.t{font-size:18px;font-weight:600}.s{font-size:13px;font-weight:500}.d{font-size:12.5px}
+</style>
+<rect class="bg" x="0.5" y="0.5" width="419" height="139" rx="10"/>
+<rect x="0.5" y="0.5" width="5" height="139" rx="2" fill="#f59e0b"/>
+<text x="22" y="34" class="t">tabswarm</text>
+<text x="22" y="58" class="s">One task, many chat tabs.</text>
+<text x="22" y="84" class="d">Fan a job out over ChatGPT / Gemini web chats and</text><text x="22" y="102" class="d">local agents, merge the answers.</text>
+<circle cx="26" cy="122" r="5" fill="#f59e0b"/><text x="38" y="126" class="d">JavaScript</text>
+</svg>
